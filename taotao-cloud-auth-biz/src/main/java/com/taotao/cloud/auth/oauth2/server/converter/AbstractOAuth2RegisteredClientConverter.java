@@ -36,7 +36,7 @@ import java.util.stream.Collectors;
  * @since : 2023/5/13 10:34
  */
 public abstract class AbstractOAuth2RegisteredClientConverter<
-                T extends AbstractOAuth2RegisteredClient>
+                T extends AbstractOAuth2RegisteredClient<T>>
         implements RegisteredClientConverter<T> {
 
     @Override
