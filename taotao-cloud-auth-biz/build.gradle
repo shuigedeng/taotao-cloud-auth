@@ -133,9 +133,9 @@ dependencies {
     api "org.springframework.boot:spring-boot-starter-oauth2-authorization-server"
 
     //https://search.maven.org/artifact/com.nimbusds/nimbus-jose-jwt
-    api "com.nimbusds:nimbus-jose-jwt:10.10"
+    implementation "com.nimbusds:nimbus-jose-jwt:10.11.1"
     //https://search.maven.org/artifact/com.nimbusds/oauth2-oidc-sdk
-    api 'com.nimbusds:oauth2-oidc-sdk:11.39'
+    implementation 'com.nimbusds:oauth2-oidc-sdk:11.39.1'
 
     api "org.apache.commons:commons-collections4"
 
